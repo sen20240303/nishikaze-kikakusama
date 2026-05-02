@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
@@ -28,7 +28,10 @@
     <!-- google-font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- css -->
     <link rel="stylesheet" href="./assets/css/lib/swiper-bundle.min.css" />
@@ -37,59 +40,1153 @@
     <!-- GSAP -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <meta name="robots" content="noindex" />
   </head>
 
   <body>
-		<header class="p-header">
-			<div class="p-header__inner">
-				<a href="" class="p-header__logo">ロゴ</a>
-				<nav class="p-header__nav">
-					<ul class="p-header__list">
-						<li><a href="">トップ</a></li>
-						<li><a href="">私たちについて</a></li>
-						<li><a href="">サービス</a></li>
-					</ul>
-					<a href="" class="p-header__btn">Contact</a>
-				</nav>
-			</div>
-		</header>
-		
-		<button class="p-drawer__icon">
-			<div class="p-drawer__icon--bar"></div>
-			<div class="p-drawer__icon--bar"></div>
-			<div class="p-drawer__icon--bar"></div>
-		</button>
-		
-		<div class="p-drawer">
-			<div class="p-drawer__body">
-				<ul class="p-drawer__list">
-					<li><a href="">トップ</a></li>
-					<li><a href="">私たちについて</a></li>
-					<li><a href="">サービス</a></li>
-				</ul>
-				<a href="" class="p-drawer__btn">お問い合わせ</a>
-			</div>
-		</div>
+    <a href="" class="p-header__logo"
+      ><img src="./assets/img/header-logo.webp" alt="ロゴ" width="" height=""
+    /></a>
+    <header class="p-header">
+      <div class="p-header__btns">
+        <a href="tel:0467995252" class="p-header__btn --patient"
+          ><p>ご相談・ご予約<span class="u-sp">はこちら</span></p>
+          <span class="u-pc">0467-33-5252</span></a
+        >
+        <a href="" class="p-header__btn --medical">
+          医療・介護関係者の方<span class="u-pc"
+            >（診療情報提供者はこちら）
+          </span>
+        </a>
+      </div>
 
-
+      <button class="p-drawer__icon">
+        <div class="p-drawer__icon--bar-wrapper">
+          <div class="p-drawer__icon--bar"></div>
+          <div class="p-drawer__icon--bar"></div>
+          <div class="p-drawer__icon--bar"></div>
+          <p class="p-drawer__icon--bar-text u-pc">menu</p>
+          <p class="p-drawer__icon--bar-text u-sp">MENU</p>
+        </div>
+      </button>
+    </header>
+    <div class="p-drawer">
+      <div class="p-drawer__body">
+        <ul class="p-drawer__list">
+          <li><a href="">私たちができること</a></li>
+          <li><a href="">このような症状はご相談ください</a></li>
+          <li><a href="">診療までの流れ</a></li>
+          <li><a href="">よくある質問</a></li>
+          <li><a href="">施設案内</a></li>
+        </ul>
+        <a href="tel:0467335252" class="p-drawer__btn --patient"
+          >ご相談・ご予約<span>0467-33-5252</span></a
+        >
+        <a href="" class="p-drawer__btn --medical"
+          >医療・介護関係者の方<span>（診療情報提供者はこちら）</span></a
+        >
+      </div>
+    </div>
 
     <main class="l-main">
-      <section class="p-test">
-        <div class="l-inner">
-          <div class="p-test__container">
-            <div class="p-test__text-wrap">
-              <h2 class="p-test__title">たいとる</h2>
-              <p class="p-test__text">
-                テストテキストですテストテキストテストテキストですテストテキストテストテキストですテストテキストテストテキストですテストテキスト
-              </p>
-            </div>
-            <picture class="p-test__img">
-              <img src="./assets/img/profile-icon.jpeg" alt='' width='' height='' loading='lazy'>
+      <section class="p-fv">
+        <div class="p-fv-inner">
+          <div class="p-fv__bg">
+            <img src="assets/img/decoration-lightblue.webp" alt="" />
+          </div>
+          <div class="p-fv-content">
+            <h1 class="p-fv-main-title">
+              一人ひとりの<br />暮らしに寄り添った<br /><span
+                class="highlight-main"
+                >医療</span
+              >と<span class="highlight-sub">サポート</span>を届けたい
+            </h1>
+            <picture class="fv-image">
+              <source
+                srcset="assets/img/fv-img1.webp"
+                media="(min-width: 768px)"
+              />
+              <img
+                src="assets/img/sp/fv-sp-img1.webp"
+                alt=""
+                width=""
+                height=""
+                loading="lazy"
+              />
             </picture>
+          </div>
+        </div>
+        <nav class="p-fv__nav">
+          <ul class="p-fv__list">
+            <li><a href="">私たちができること</a></li>
+            <li><a href="">このような症状はご相談ください</a></li>
+            <li><a href="">診療までの流れ</a></li>
+            <li><a href="">当院の認知症ケア</a></li>
+            <li><a href="">よくある質問</a></li>
+            <li><a href="">施設案内</a></li>
+          </ul>
+        </nav>
+      </section>
+      <section class="p-message">
+        <div class="p-message__inner l-inner">
+          <h2 class="p-message__title c-heading-ja --blue-left">
+            安心のために<br />私たちができること
+          </h2>
+
+          <div class="p-message__content">
+            <div class="p-message__left">
+              <div class="p-message__image">
+                <img
+                  src="./assets/img/message-img.webp"
+                  alt="医師と患者の相談風景"
+                  width="468"
+                  height="357"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-message__decoration">
+                <img
+                  src="./assets/img/decoration-icon-text.webp"
+                  alt="What we can do for your peace of mind"
+                  width="305"
+                  height="274"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div class="p-message__right">
+              <div class="p-message__body">
+                <p>
+                  安心のために私たちができること。<br />
+                  それは、ご本人やご家族が「相談してよかった」と思える時間をつくることです。<br />
+                  気になる変化やもの忘れに気づいたとき、多くの方が不安や戸惑いを抱えながら、これからのことを考え始めます。
+                </p>
+
+                <p>
+                  <span class="p-message__accent"
+                    >「どうしたらいいのだろう」</span
+                  ><br />
+                  <span class="p-message__accent"
+                    >「これからどうなるのだろう」</span
+                  >
+                </p>
+
+                <p>
+                  そんな思いを抱えながら、ご本人やご家族は、これからの生活や過ごし方について、たくさん悩み、考え、ときには葛藤しながら、一つひとつ選択をしていきます。
+                </p>
+
+                <p>
+                  私たちは、その時間にそっと寄り添いながら、ご本人やご家族が自分たちの選んだ道に<br /><span
+                    class="p-message__accent"
+                    >「この道でよかった」</span
+                  >と思える未来につながる支援を大切にしています。<br />
+                  その想いを胸に、一人ひとりに寄り添った医療とサポートを届けていきたいと考えています。
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
+      <section class="p-symptoms">
+        <div class="p-symptoms__inner l-inner">
+          <h2 class="p-symptoms__title c-heading-ja --blue-left">
+            このような症状は<br />ご相談ください
+          </h2>
+
+          <div class="p-symptoms__content">
+            <ul class="p-symptoms__list">
+              <li class="p-symptoms__item">
+                <span>同じことを何度も言ったり、聞いたりする</span>
+              </li>
+              <li class="p-symptoms__item">
+                <span>物の置き場所がわからなくなる</span>
+              </li>
+              <li class="p-symptoms__item">
+                <span>今日が何月何日か、季節がいつかわからなくなる</span>
+              </li>
+              <li class="p-symptoms__item">
+                <span>慣れた道で迷う</span>
+              </li>
+              <li class="p-symptoms__item">
+                <span>些細なことで急に怒りっぽくなる</span>
+              </li>
+              <li class="p-symptoms__item">
+                <span>「あれ」「それ」が増え、物の名前が出てこなくなる</span>
+              </li>
+            </ul>
+
+            <div class="p-symptoms__images">
+              <div class="p-symptoms__image">
+                <img
+                  src="./assets/img/symptoms-img1.webp"
+                  alt="施設内の廊下"
+                  width=""
+                  height=""
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-symptoms__image">
+                <img
+                  src="./assets/img/symptoms-img2.webp"
+                  alt="施設内の廊下"
+                  width=""
+                  height=""
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-cta">
+        <div class="p-cta__inner l-inner">
+          <div class="p-cta__contact">
+            <p class="p-cta__contact-title">ご相談・ご予約</p>
+            <p class="p-cta__contact-desc">
+              平日 8:30〜18:30（年末年始を除く）
+            </p>
+            <a href="tel:0467-33-5252" class="p-cta__contact-tel">
+              0467-33-5252
+            </a>
+          </div>
+
+          <!-- <div class="p-cta__schedule">
+            <table class="p-cta__schedule-table">
+              <thead>
+                <tr>
+                  <th>診療時間</th>
+                  <th>月</th>
+                  <th>火</th>
+                  <th>水</th>
+                  <th>木</th>
+                  <th>金</th>
+                  <th>土</th>
+                  <th>日</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>9:00 - 12:30</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>／</td>
+                </tr>
+                <tr>
+                  <td>14:00 - 18:30</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>●</td>
+                  <td>▲</td>
+                  <td>／</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="p-cta__schedule-note">
+              休診日：日曜・祝日　▲…14:00-17:00
+            </p>
+          </div> -->
+        </div>
+      </section>
+
+      <section class="p-flow">
+        <div class="p-flow__inner l-inner">
+          <h2 class="p-flow__title c-heading-ja --blue-bottom">
+            診断までの流れ
+          </h2>
+
+          <ol class="p-flow__list">
+            <li class="p-flow__item">
+              <div class="p-flow__item-head">
+                <span class="p-flow__item-num">01</span>
+                <h3 class="p-flow__item-title">ご予約・ご相談</h3>
+              </div>
+              <div class="p-flow__item-body">
+                <div class="p-flow__item-content">
+                  <p class="p-flow__item-text">
+                    まずは
+                    <span class="p-flow__tel"
+                      >相談専用ダイヤル
+                      <a href="tel:0467-33-5252" class="p-flow__num"
+                        >0467-33-5252</a
+                      ></span
+                    >
+                    へお電話ください
+                  </p>
+                  <p>
+                    ※かかりつけ医からの紹介状がある方は、その旨をお伝えください
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="p-flow__item">
+              <div class="p-flow__item-head">
+                <span class="p-flow__item-num">02</span>
+                <h3 class="p-flow__item-title">初回ご来院</h3>
+              </div>
+              <div class="p-flow__item-body">
+                <ul class="p-flow__item-content">
+                  <li>
+                    <p class="p-flow__item-label">・医師の診察</p>
+                  </li>
+                  <li>
+                    <p class="p-flow__item-label">・簡易認知機能検査</p>
+                    <p class="p-flow__item-desc">
+                      …5分程度のやりとりの検査で認知機能のスクリーニングを行います。
+                    </p>
+                  </li>
+                  <li>
+                    <p class="p-flow__item-label">・頭部MRI検査</p>
+                    <p class="p-flow__item-desc">…約20分程度の検査です</p>
+                  </li>
+                  <li>
+                    <p class="p-flow__item-label">・採血検査</p>
+                  </li>
+                </ul>
+                <div class="p-flow__item-images">
+                  <img
+                    src="./assets/img/flow-02-img1.webp"
+                    alt="初回来院の様子"
+                    width=""
+                    height=""
+                    loading="lazy"
+                  />
+                  <img
+                    src="./assets/img/flow-02-img2.webp"
+                    alt="MRI検査の様子"
+                    width=""
+                    height=""
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </li>
+
+            <li class="p-flow__item">
+              <div class="p-flow__item-head">
+                <span class="p-flow__item-num">03</span>
+                <h3 class="p-flow__item-title">2回目ご来院</h3>
+              </div>
+              <div class="p-flow__item-body">
+                <ul class="p-flow__item-content">
+                  <li>
+                    <div class="p-flow__text-wrapper">
+                      <p class="p-flow__item-label">・認知機能検査</p>
+                      <p class="p-flow__item-desc">
+                        …より詳しい状態を確認するため、認知機能検査（約1時間）を行います。<br />ご本人だけでなく、ご家族からも生活の様子をお伺いいたします。
+                      </p>
+                    </div>
+                  </li>
+
+                  <li>
+                    <p class="p-flow__item-label">・診断結果の説明</p>
+                  </li>
+                  <li>
+                    <p class="p-flow__item-label">・今後のサポート</p>
+                    <p class="p-flow__item-desc">
+                      …診断後は、ご本人やご家族の状況に合わせて、治療や生活面のサポートをご提案いたします。必要に応じて、地域のかかりつけ医や介護・福祉サービスとも連携しながら、安心して生活を続けられるよう支援してまいります。
+                    </p>
+                  </li>
+                  <div class="p-flow__item-images">
+                    <img
+                      src="./assets/img/flow-03-img1.webp"
+                      alt="2回目来院の様子"
+                      width=""
+                      height=""
+                      loading="lazy"
+                    />
+                  </div>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="p-care">
+        <div class="p-care__inner l-inner">
+          <h2 class="p-care__title c-heading-ja --blue-bottom">
+            個人の状態にあわせた認知症ケア
+          </h2>
+          <p class="p-care__description">
+            患者さまに合ったサポートが可能です<br />
+            気になることや生活の状況に合わせて、一人ひとりに合った支援をご提案しています。
+          </p>
+          <div class="p-care__tabs-list" role="tablist">
+            <button
+              class="p-care__tabs-item"
+              role="tab"
+              id="tab1"
+              aria-controls="panel1"
+              aria-selected="true"
+              tabindex="0"
+            >
+              ご本人の不安
+            </button>
+            <button
+              class="p-care__tabs-item"
+              role="tab"
+              id="tab2"
+              aria-controls="panel2"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              ご家族の悩み
+            </button>
+            <button
+              class="p-care__tabs-item --narrow-ls"
+              role="tab"
+              id="tab3"
+              aria-controls="panel3"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              生活のサポート
+            </button>
+          </div>
+          <div class="p-care__tabs-contents">
+            <div
+              class="p-care__tabs-content-wrap js-show"
+              role="tabpanel"
+              id="panel1"
+              aria-labelledby="tab1"
+              tabindex="0"
+            >
+              <div class="p-care__tabs-content --content1">
+                <div class="p-care__body">
+                  <!-- ブロック01: このような症状の方 -->
+                  <div class="p-care-01">
+                    <div class="p-care-01__item">
+                      <div class="p-care-01__content">
+                        <h2 class="p-care-01__title">このような症状の方</h2>
+                        <ul class="p-care-01__list">
+                          <li>もの忘れ外来で軽度認知障害（MCI）と言われた</li>
+                          <li>認知機能の維持・向上のために何か取り組みたい</li>
+                          <li>自分に何ができるか相談したい</li>
+                          <li>個別で相談や支援を受けたい</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="p-care-01__arrow"></div>
+                  </div>
+
+                  <!-- ブロック02: 認知機能トレーニング（脳トレ）【担当制】 -->
+                  <div class="p-care-02">
+                    <h2 class="p-care-02__heading">
+                      認知機能トレーニング（脳トレ）【担当制】
+                    </h2>
+
+                    <div class="p-care-02__item">
+                      <div class="p-care-02__content">
+                        <h3 class="p-care-02__subtitle">
+                          ・ヒアリング・ご提案
+                        </h3>
+                        <p class="p-care-02__text">
+                          お一人おひとりの症状やお悩みに寄り添いながら、担当のセラピストがゆっくりお話をうかがいます。その方に合わせたプログラムをご提案いたします。
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="p-care-02__item">
+                      <div class="p-care-02__content">
+                        <h3 class="p-care-02__title">脳トレ</h3>
+                        <p class="p-care-02__text">
+                          「ことばがすぐに出てこない」「日付があいまいになることがある」「文字を書くことが少しむずかしくなってきた」<br />その様な日常のちょっとした気がかりも、セラピストと一緒に、無理のないペースで取り組んでいきます。<br />毎日の中で「できた」を少しずつ増やしていけるよう、サポートいたします。
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- ブロック03: たとえば、このような活動をしています -->
+                  <div class="p-care-03">
+                    <div class="p-care-03__item">
+                      <div class="p-care-03__content">
+                        <h2 class="p-care-03__heading">
+                          たとえば、このような活動をしています
+                        </h2>
+                        <div class="p-care-03__detail">
+                          <h3 class="p-care-03__subtitle">・日記の確認</h3>
+                          <p class="p-care-03__text">
+                            書くことがお好きな方には、次回の脳トレまでの宿題として日記をお願いすることがあります。エピソード記憶という体験した出来事を思い出すことが、ふだんのもの忘れの予防につながります。
+                          </p>
+                        </div>
+                        <div class="p-care-03__detail">
+                          <h3 class="p-care-03__subtitle">・書字</h3>
+                          <p class="p-care-03__text">
+                            運動や感覚、言語を用いている事で脳全体の活性化につながります。
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="p-care-img-wrapper">
+                    <img
+                      class="p-care-img --01"
+                      src="./assets/img/care-01-img1.webp"
+                      alt="医師と患者の相談風景"
+                      width="220"
+                      height="220"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --02"
+                      src="./assets/img/care-01-img2.webp"
+                      alt="ヒアリング・ご提案の様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --03"
+                      src="./assets/img/care-01-img3.webp"
+                      alt="脳トレの様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --04"
+                      src="./assets/img/care-01-img4.webp"
+                      alt="活動の様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="p-care__tabs-content-wrap"
+              role="tabpanel"
+              id="panel2"
+              aria-labelledby="tab2"
+              tabindex="0"
+            >
+              <div class="p-care__tabs-content --content2">
+                <div class="p-care__body">
+                  <!-- ブロック01: よくあるお悩み -->
+                  <div class="p-care-01">
+                    <div class="p-care-01__item">
+                      <div class="p-care-01__content">
+                        <h2 class="p-care-01__title">よくあるお悩み</h2>
+                        <ul class="p-care-01__list">
+                          <li>「もしかして認知症？」と心配</li>
+                          <li>受診させるべきか迷っている</li>
+                          <li>本人にどう接すればいい？</li>
+                          <li>介護と仕事の両立が心配</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="p-care-01__arrow"></div>
+                  </div>
+
+                  <!-- ブロック02: ご家族相談サポート（専門相談窓口） -->
+                  <div class="p-care-02">
+                    <h2 class="p-care-02__heading">
+                      ご家族相談サポート（専門相談窓口）
+                    </h2>
+
+                    <div class="p-care-02__item">
+                      <div class="p-care-02__content">
+                        <h3 class="p-care-02__subtitle"></h3>
+                        <p class="p-care-02__text">
+                          ご家族の皆さまのお悩みやご不安にも、丁寧に寄り添います。おひとりで抱え込まず、どうぞお気軽にご相談ください。
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- ブロック03: たとえば、こんなサポートを行っています -->
+                  <div class="p-care-03">
+                    <div class="p-care-03__item">
+                      <div class="p-care-03__content">
+                        <h2 class="p-care-03__heading">
+                          たとえば、こんなサポートを行っています。
+                        </h2>
+                        <div class="p-care-03__detail">
+                          <h3 class="p-care-03__subtitle">
+                            ・診察前のご家族相談
+                          </h3>
+                          <p class="p-care-03__text">
+                            ご本人様の診察前に、ご家族だけでゆっくりご相談いただけます。
+                          </p>
+                        </div>
+                        <div class="p-care-03__detail">
+                          <h3 class="p-care-03__subtitle">
+                            ・制度やサービスのご案内
+                          </h3>
+                          <p class="p-care-03__text">
+                            介護保険や福祉サービスなどについて、分かりやすくご説明し、活用方法も一緒に考えます。
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="p-care-img-wrapper">
+                    <img
+                      class="p-care-img --05"
+                      src="./assets/img/care-02-img1.webp"
+                      alt="相談室の様子"
+                      width="220"
+                      height="220"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --06"
+                      src="./assets/img/care-02-img2.webp"
+                      alt="家族相談サポートの様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --07"
+                      src="./assets/img/care-02-img3.webp"
+                      alt="サポートの様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="p-care__tabs-content-wrap"
+              role="tabpanel"
+              id="panel3"
+              aria-labelledby="tab3"
+              tabindex="0"
+            >
+              <div class="p-care__tabs-content --content3">
+                <div class="p-care__body">
+                  <!-- ブロック01: よくあるお悩み -->
+                  <div class="p-care-01">
+                    <div class="p-care-01__item">
+                      <div class="p-care-01__content">
+                        <h2 class="p-care-01__title">よくあるお悩み</h2>
+                        <ul class="p-care-01__list">
+                          <li>自宅での生活を続けたい</li>
+                          <li>遠方に住む本人のことが心配</li>
+                          <li>自宅にいながら相談したい</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="p-care-01__arrow"></div>
+                  </div>
+
+                  <!-- ブロック02: オンラインサポート [担当制] -->
+                  <div class="p-care-02">
+                    <h2 class="p-care-02__heading">
+                      オンラインサポート［担当制］
+                    </h2>
+
+                    <div class="p-care-02__item">
+                      <div class="p-care-02__content">
+                        <h3 class="p-care-02__subtitle">
+                          ・ヒアリング・ご提案
+                        </h3>
+                        <p class="p-care-02__text">
+                          お一人おひとりの生活のご様子に合わせて、その方に合ったお声かけのプランを一緒に考えていきます。
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- ブロック03: 実際のオンラインサポートでは -->
+                  <div class="p-care-03">
+                    <div class="p-care-03__item">
+                      <div class="p-care-03__content">
+                        <h2 class="p-care-03__heading">
+                          実際のオンラインサポートでは...
+                        </h2>
+                        <div class="p-care-03__detail">
+                          <h3 class="p-care-03__subtitle">
+                            ・お薬の飲み忘れを防ぐお声かけ
+                          </h3>
+                          <p class="p-care-03__text">
+                            決まった時間にお声がけいたします。毎日の習慣づくりを一緒に支えていきます。
+                          </p>
+                        </div>
+                        <div class="p-care-03__detail">
+                          <h3 class="p-care-03__subtitle">
+                            ・お顔を見ながらのご相談
+                          </h3>
+                          <p class="p-care-03__text">
+                            専門のセラピストとビデオ通話でお話しいただけます。日々の過ごし方やご不安なことも、安心してご相談ください。
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="p-care-img-wrapper">
+                    <img
+                      class="p-care-img --08"
+                      src="./assets/img/care-03-img1.webp"
+                      alt="オンラインサポートの環境"
+                      width="220"
+                      height="220"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --09"
+                      src="./assets/img/care-03-img2.webp"
+                      alt="オンラインサポートの様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                    <img
+                      class="p-care-img --10"
+                      src="./assets/img/care-03-img3.webp"
+                      alt="ビデオ通話での相談の様子"
+                      width="220"
+                      height="160"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="p-faq">
+        <div class="p-faq__inner l-inner">
+          <h2 class="p-faq__title c-heading-ja --blue-bottom">よくある質問</h2>
+
+          <div class="p-faq__content">
+            <div class="p-faq__group">
+              <div class="p-faq__category">
+                <p class="p-faq__category-ja">診察</p>
+                <p class="p-faq__category-en">consultation</p>
+              </div>
+              <div class="faq-items">
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >どのような人が受診・相談できますか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        「最近もの忘れが多くなった」「性格が変わった気がする」など、認知症の不安があるご本人様、またはそのご家族様が対象です。年齢制限はございませんので、65歳未満で発症する若年性認知症の疑いがある方もご相談ください。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >受診には、かかりつけ医の「紹介状」は必要ですか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        必須ではありませんが、これまでのご病気の経過や服用中のお薬などを正確に把握するため、できる限りかかりつけ医からの紹介状（診療情報提供書）をご持参いただくことをお勧めしております。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >受診の際、何を持っていけばよいですか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        マイナ保険証（または資格確認書）、各種医療受給者証、お薬手帳、お持ちであれば紹介状をご持参ください。また、ご自宅での様子や気になっている症状をまとめたメモがあると、診察がよりスムーズになります。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >診断がついた後は、ずっとこちらのセンターに通院するのですか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        必ずしも当センターへの通院を続けていただく必要はありません。当センターでは、専門的な診断や治療方針の検討を行った後、必要に応じて地域のかかりつけ医と連携しながら診療を進めていきます。ご本人やご家族のご希望、生活環境などを踏まえながら、通院しやすい医療機関で継続して診療を受けていただけるようご案内いたします。また、必要な際には当センターでの再診やご相談も可能ですので、安心してご利用ください。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <div class="p-faq__group">
+              <div class="p-faq__category">
+                <p class="p-faq__category-ja">料金</p>
+                <p class="p-faq__category-en">fee</p>
+              </div>
+              <div class="faq-items">
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >家族だけで相談する場合、費用はかかりますか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        「家族相談」のご相談は、自費診療（3,300円／40分）となります。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <div class="p-faq__group">
+              <div class="p-faq__category">
+                <p class="p-faq__category-ja">時間</p>
+                <p class="p-faq__category-en">time</p>
+              </div>
+              <div class="faq-items">
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >初診の日は、どのくらい時間がかかりますか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        問診をはじめ、認知機能検査、MRIなどの画像検査、採血、医師の診察をまとめて行う場合、2〜3時間、あるいは半日程度かかることがございます。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <div class="p-faq__group">
+              <div class="p-faq__category">
+                <p class="p-faq__category-ja">その他</p>
+                <p class="p-faq__category-en">other</p>
+              </div>
+              <div class="faq-items">
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >本人が受診を嫌がっているのですが、どうすればよいですか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        ご本人が病院に行くのをためらうケースは決して珍しくありません。無理に連れてこようとせず、まずはご家族様だけで当センターの「医療相談窓口」へご相談ください。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >認知症の新しい治療薬（レカネマブなど）は処方してもらえますか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        当クリニックでは初回投与後６か月以降のフォローアップ投与の実施が可能です。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-item-question">
+                    <span class="faq-item-question-inner">
+                      <b class="faq-item-qa-label">Q.</b>
+                      <span class="faq-item-question-text"
+                        >介護保険の申請や、今後のことも相談できますか？</span
+                      >
+                    </span>
+                    <svg
+                      class="faq-item-question-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="19"
+                      viewBox="0 0 18 19"
+                      fill="none"
+                    >
+                      <line
+                        y1="9.5"
+                        x2="18"
+                        y2="9.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                      <line
+                        x1="8.96875"
+                        y1="0.5"
+                        x2="8.96875"
+                        y2="18.5"
+                        stroke="#293639"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </summary>
+                  <div class="faq-item-answer">
+                    <div class="faq-item-answer-inner">
+                      <b class="faq-item-qa-label">A.</b>
+                      <p class="faq-item-answer-text">
+                        はい、ご相談いただけます。介護保険の申請手続きのご案内や、お住まいの地域の地域包括支援センター、ケアマネジャーと連携し、ご自宅での生活環境を整えるお手伝いをいたします。
+                      </p>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="l-footer"></footer>
